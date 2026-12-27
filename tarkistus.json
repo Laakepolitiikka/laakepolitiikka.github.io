@@ -1,0 +1,183 @@
+{
+  "aiempi": {
+    "Vastustaa tai ei hyväksy nykyisellään": 20,
+    "Tekninen / ei yksiselitteistä kantaa": 23,
+    "Kriittinen / riskejä": 32,
+    "Ei tunnistettua kantaa": 4,
+    "Kannattaa rajattua laajennusta": 7,
+    "Kannattaa avaamista / laajempaa mallia": 10
+  },
+  "tarkistettu": {
+    "Kanta myyntikanavaan": {
+      "Vastustaa tai ei hyväksy nykyisellään": 26,
+      "Kannattaa rajattua laajennusta": 9,
+      "Ei tunnistettua kantaa": 10,
+      "Tekninen / ei yksiselitteistä kantaa": 19,
+      "Kriittinen / riskejä": 22,
+      "Kannattaa avaamista / laajempaa mallia": 10
+    },
+    "Lääkemääräys: K-kentän kanta": {
+      "Myönteinen, myös osittain/ehdoin": 53,
+      "Ei asiasisältöä K-kentässä": 41,
+      "Tekninen / ei selvää kantaa": 2
+    },
+    "Myyntikatevero: F-kentän kanta": {
+      "Ei varmistettua nimenomaista kantaa F-kentässä": 71,
+      "Myönteinen veropohjan muutokselle": 24,
+      "Esittää vaihtoehtoista veropohjaa": 1
+    },
+    "Sivuapteekkivähennys: havainto": {
+      "Säilyttäisi tai korvaisi tukimekanismin": 13,
+      "Ei varmistettua erillishavaintoa": 56,
+      "Poistamista koskeva huoli tai kritiikki": 26,
+      "Puoltaa poistamista, suorat tuet vaihtoehtona": 1
+    }
+  },
+  "muutokset": [
+    {
+      "ID": "LP-002",
+      "Lausunnonantaja": "Organisaatiota ei ilmoitettu (lausunto 2)",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Kannattaa rajattua laajennusta",
+      "Perustelu": "Hyväksyy joidenkin tuotteiden vähittäismyynnin, mutta painottaa henkilöstön osaamista; tarkka valikoima avoin.",
+      "Lähdekentät": "P3"
+    },
+    {
+      "ID": "LP-003",
+      "Lausunnonantaja": "Pelkosenniemen kunta, Kunnanhallitus",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Huoli verouudistuksen vaikutuksista apteekkiverkkoon; ei erillistä myyntikanavakantaa.",
+      "Lähdekentät": "P4"
+    },
+    {
+      "ID": "LP-009",
+      "Lausunnonantaja": "Petosen apteekki",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Pitää esitettyä myyntikanavamuutosta kannattamattomana apteekkitalouden riskien vuoksi.",
+      "Lähdekentät": "P10"
+    },
+    {
+      "ID": "LP-015",
+      "Lausunnonantaja": "Terveyden ja hyvinvoinnin laitos THL",
+      "Vanha luokka": "Kannattaa rajattua laajennusta",
+      "Uusi luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Perustelu": "Kannattaa vähäriskisten lääkkeiden saatavuus- ja hintatavoitetta, ei ilmaise yksiselitteistä kantaa avaamisen periaatteeseen; esittää hakemusvaatimuksen poistoa.",
+      "Lähdekentät": "G16, H16"
+    },
+    {
+      "ID": "LP-022",
+      "Lausunnonantaja": "Valtion taloudellinen tutkimuskeskus",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Kannattaa rajattua laajennusta",
+      "Perustelu": "Pitää luontevana aloittaa vähäriskisistä valmisteista ja arvioida laajentamista kokemusten perusteella.",
+      "Lähdekentät": "G23, H23"
+    },
+    {
+      "ID": "LP-028",
+      "Lausunnonantaja": "PAM-Apteekkialan osasto ry os.320",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Perustelu": "Myyntikanavakenttä käsittelee pääosin sivuapteekkiveroa ja lääkkeiden kuljetusta; erillistä avaamiskantaa ei tunnistettu.",
+      "Lähdekentät": "H29"
+    },
+    {
+      "ID": "LP-030",
+      "Lausunnonantaja": "Kliinisen Farmasian Seura ry",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Kritisoi apteekkitalouden heikentämistä, ei erillistä myyntikanavakantaa.",
+      "Lähdekentät": "P31"
+    },
+    {
+      "ID": "LP-031",
+      "Lausunnonantaja": "Suomen Farmasialiitto ry",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Ilmaisee suoraan, ettei voi kannattaa myyntikanavan laajennusta, vaikka tukee valvontaa jos se toteutuu.",
+      "Lähdekentät": "G32, H32, I32"
+    },
+    {
+      "ID": "LP-046",
+      "Lausunnonantaja": "Lääketeollisuus ry",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Kannattaa rajattua laajennusta",
+      "Perustelu": "Kannattaa vaiheittaista, rajattua myyntikanavan laajennusta sekä valmistekohtaista lupamenettelyä.",
+      "Lähdekentät": "G47, H47, I47"
+    },
+    {
+      "ID": "LP-048",
+      "Lausunnonantaja": "Helsingin yliopisto",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Pitää myyntikanavan laajentamista lähtökohtaisesti kannattamattomana.",
+      "Lähdekentät": "G49, H49"
+    },
+    {
+      "ID": "LP-049",
+      "Lausunnonantaja": "Kuuloliitto ry",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Perustelu": "Kokonaisuudistuksen saatavuus- ja turvallisuushuolia; ei yksiselitteistä avaamiskantaa.",
+      "Lähdekentät": "P50"
+    },
+    {
+      "ID": "LP-051",
+      "Lausunnonantaja": "Suomen lähi- ja perushoitajaliitto SuPer ry",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Ilmaisee suoraan, ettei kannata myyntiä apteekkien ulkopuolella.",
+      "Lähdekentät": "H52, P52"
+    },
+    {
+      "ID": "LP-059",
+      "Lausunnonantaja": "STTK ry.",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Ei kannata ehdotusta myydä vähäriskisiä lääkkeitä päivittäistavarakaupoissa ilman lääkeneuvontaa.",
+      "Lähdekentät": "G60, H60"
+    },
+    {
+      "ID": "LP-061",
+      "Lausunnonantaja": "Hyvinvointiala HALI",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Käsittelee lääkekeskusten ja rokotteiden jakelua; ei kantaa itsehoitolääkkeiden vähittäismyyntiin.",
+      "Lähdekentät": "P62"
+    },
+    {
+      "ID": "LP-062",
+      "Lausunnonantaja": "Maaseutupolitiikan MaalleKo-verkosto (Maaseudun asuttavuus, asuminen ja kotoutuminen maaseudulla)",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Huoli maaseudun apteekkiverkosta ja sivuapteekkivähennyksestä, ei erillistä itsehoitolääkkeiden myyntikanavakantaa.",
+      "Lähdekentät": "P63"
+    },
+    {
+      "ID": "LP-066",
+      "Lausunnonantaja": "Lääkealan turvallisuus- ja kehittämiskeskus Fimea",
+      "Vanha luokka": "Kriittinen / riskejä",
+      "Uusi luokka": "Vastustaa tai ei hyväksy nykyisellään",
+      "Perustelu": "Katsoo ehdotuksen olevan rationaalisen lääkehoidon näkökulmasta perusteeton; tukee kuitenkin valmistekohtaista hakemusmallia, jos avaaminen toteutetaan.",
+      "Lähdekentät": "G67, H67, P67"
+    },
+    {
+      "ID": "LP-083",
+      "Lausunnonantaja": "Siikalatvan kunta",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Käsittelee apteekkiverkoston ja sivuapteekkien huolia; ei erillistä myyntikanavakantaa.",
+      "Lähdekentät": "P84"
+    },
+    {
+      "ID": "LP-088",
+      "Lausunnonantaja": "Maaseutupolitiikan pääsihteeri",
+      "Vanha luokka": "Tekninen / ei yksiselitteistä kantaa",
+      "Uusi luokka": "Ei tunnistettua kantaa",
+      "Perustelu": "Painottaa maaseudun apteekkipalvelujen turvaamista; erillistä avaamiskantaa ei tunnistettu.",
+      "Lähdekentät": "E89, F89, K89, P89"
+    }
+  ],
+  "lähde_sha256": "64d8545f00ae6692db5f4b0c97712123c2c53d93e9254722652ba853bcae88d7"
+}
