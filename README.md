@@ -43,3 +43,7 @@ Kannan luokittelu vaatii edelleen täydentävän riippumattoman tarkistuksen. Ko
 ## Versio 4 (27.12.2026)
 
 Lisätty apteekkiverkosto.html ja verkosto.js sekä erilliset apteekkiverkosto.csv ja apteekkiverkosto.json (96 riviä, 67 alustavaa verkostohavaintoa, lähdesolut ja perustelut). Uusi CSV on Excel-yhteensopiva; aiemman lausunnot.xlsx-tiedoston ja myyntikanavakoodauksen sisältö jätetty ennalleen. Lääkehuollon rahoitus, farmaseuttisen työn arvo ja arvioiden rajat on dokumentoitu lähteineen. Uusi sivu lisätty sivukarttaan ja valikkoon.
+
+## Versio 5 (27.12.2026)
+
+Lisätty eduskuntakasittely.html (HE 111/2025 vp): perustuslakivaliokunnan huomautus, valiokuntien ratkaisut, palautusäänestys ja osapuolten perustelut lähteineen. Navigaatio ja sivustokartta päivitetty. Lausuntoaineisto ja sen luokittelu säilytetty ennallaan.
